@@ -22,7 +22,7 @@ Copyright © 2026 Yeondong Yang. All rights reserved.
    Session Sync로 맞춘 대화와 파일은 전적으로 사용자의 것입니다. 이 사용 허가는 그 데이터에 어떠한 권리도 주장하지 않습니다.
 
 4. 제3자 구성요소
-   Session Sync는 각자의 라이선스로 배포되는 오픈소스 구성요소(Python 등)를 포함합니다. 해당 구성요소에는 이 문서가 아니라 각자의 라이선스가 적용됩니다.
+   Session Sync 설치 파일에는 각자의 라이선스로 배포되는 구성요소(Python, OpenSSL, PyInstaller 등의 오픈소스와 Microsoft Visual C++ 런타임)가 들어 있습니다. 해당 구성요소에는 이 문서가 아니라 각자의 라이선스가 적용됩니다. 목록과 원문은 THIRD-PARTY-NOTICES.txt에 있습니다.
 
 5. 보증의 부인
    Session Sync는 "있는 그대로" 제공됩니다. 상품성, 특정 목적에의 적합성, 비침해에 대한 것을 포함해 명시적이든 묵시적이든 어떠한 보증도 하지 않습니다.
@@ -35,4 +35,4 @@ Copyright © 2026 Yeondong Yang. All rights reserved.
 
 This software is not open source. Personal, academic, educational, and research use is granted free of charge. Redistribution, resale, inclusion in paid products or services, reverse engineering, and removal of copyright notices are prohibited.
 Provided "as is" without warranty of any kind; the copyright holder is not liable for any damages arising from its use.
-Third-party open-source components remain under their respective licenses.
+Third-party components remain under their respective licenses; see THIRD-PARTY-NOTICES.txt.
