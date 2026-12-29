@@ -12,13 +12,14 @@ Session Sync 설치 파일에는 아래 구성요소가 들어 있습니다. 각
   zlib                              1.3.1      zlib license                                part 2
   libmpdec                          4.0.0      BSD 2-Clause                                part 2
   liblzma (XZ Utils)                5.2.5      public domain                               none needed
+  SQLite                            3.49.1     public domain                               none needed
   Microsoft Visual C++ runtime      14         Microsoft Distributable Code                conditions in part 1
   PyInstaller bootloader            6.22.3     GPL 2.0 or later with bootloader exception  part 3
     and run-time hooks                         Apache License 2.0                          part 3
   Inno Setup (setup, uninstaller)   6.7        Inno Setup License                          part 4
 
 Part 1 also names Tcl/Tk, which is not in Session Sync. PyInstaller's exception allows programs made with it to be given out under any license.
-Sources: python.org, openssl.org, pyinstaller.org, jrsoftware.org
+Sources: python.org, openssl.org, sqlite.org, pyinstaller.org, jrsoftware.org
 
 
 ====================================================================================================
